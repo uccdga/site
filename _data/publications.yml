@@ -236,7 +236,6 @@
   type: "bulletin"
 - date: "2026-07-12"
   type: "bulletin"
-  
 - date: "2026-07-19"
   type: "bulletin"
 - date: "2026-07-26"
@@ -280,6 +279,8 @@
 - date: "2026-11-15"
   type: "bulletin"
 - date: "2026-11-22"
+  type: "bulletin"
+- date: "2026-11-29"
   type: "bulletin"
 - date: "2026-12-01"
   type: "lamplighter"
