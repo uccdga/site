@@ -16,7 +16,7 @@
 #   - Monday before the 11 AM-only Sundays (mid-December) -> set current: christmas
 #   - January 1               -> set current: two
 #-------------------------------
-current: two
+current: christmas
 
 two:
   short: "8:45 & 11:00 AM"
